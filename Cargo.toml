@@ -1,0 +1,11 @@
+[package]
+name = "moth"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+modwire = "*"
+paste = "*"
+strum = { version = "*", features = ["derive"] }
+serde = { version = "*", features = ["derive"] }
+thiserror = "*"
