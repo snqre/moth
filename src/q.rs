@@ -7,6 +7,7 @@ modwire::expose!(
 	pub clone
 	pub eq
 	pub from
+	pub from_prim
 	pub lerp
 	pub muldiv
 	pub ord
@@ -52,6 +53,7 @@ pub enum Error {
 
 pub type Precision = u8;
 
+#[derive(Hash)]
 pub struct Q<const A: Precision, B>(B);
 
 #[cold]
